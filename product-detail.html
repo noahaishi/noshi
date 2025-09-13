@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - Luminar Premium Clothing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@200;300;400;500;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Luminar</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="nav-icon" id="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" class="nav-icon" id="cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <input type="text" placeholder="Search for products..." class="search-input">
+            <button class="search-close">&times;</button>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="shop.html">Shop</a>
+                <span>/</span>
+                <a href="shop.html?category=t-shirts">T-Shirts</a>
+                <span>/</span>
+                <span>Premium Cotton Tee</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-layout">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=1000&fit=crop" alt="Premium Cotton Tee" id="main-product-image">
+                        <div class="image-zoom" id="image-zoom">
+                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&h=2000&fit=crop" alt="Premium Cotton Tee">
+                        </div>
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=250&fit=crop" alt="Front view" class="thumbnail active" data-image="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=1000&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a4?w=200&h=250&fit=crop" alt="Back view" class="thumbnail" data-image="https://images.unsplash.com/photo-1556821840-3a63f95609a4?w=800&h=1000&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=200&h=250&fit=crop" alt="Side view" class="thumbnail" data-image="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&h=1000&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1571513720942-0b5b0b5b5b5b?w=200&h=250&fit=crop" alt="Detail view" class="thumbnail" data-image="https://images.unsplash.com/photo-1571513720942-0b5b0b5b5b5b?w=800&h=1000&fit=crop">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <div class="product-category">T-Shirts</div>
+                    <h1 class="product-title">Premium Cotton Tee</h1>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">(4.8) 127 reviews</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$89</span>
+                        <span class="original-price">$120</span>
+                        <span class="discount">25% OFF</span>
+                    </div>
+                    <div class="product-description">
+                        <p>Experience unparalleled comfort with our Premium Cotton Tee. Crafted from 100% organic cotton, this essential piece combines luxury with everyday wearability. The perfect blend of style and substance.</p>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color</label>
+                            <div class="color-options">
+                                <div class="color-option selected" data-color="black" style="background: #000;" title="Black"></div>
+                                <div class="color-option" data-color="white" style="background: #fff; border: 1px solid #ccc;" title="White"></div>
+                                <div class="color-option" data-color="navy" style="background: #001f3f;" title="Navy"></div>
+                                <div class="color-option" data-color="gray" style="background: #666;" title="Gray"></div>
+                            </div>
+                        </div>
+
+                        <!-- Size Selection -->
+                        <div class="option-group">
+                            <label>Size</label>
+                            <div class="size-options">
+                                <button class="size-option" data-size="xs">XS</button>
+                                <button class="size-option" data-size="s">S</button>
+                                <button class="size-option selected" data-size="m">M</button>
+                                <button class="size-option" data-size="l">L</button>
+                                <button class="size-option" data-size="xl">XL</button>
+                            </div>
+                            <a href="#" class="size-guide">Size Guide</a>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="option-group">
+                            <label>Quantity</label>
+                            <div class="quantity-selector">
+                                <button class="quantity-btn" id="decrease-qty">-</button>
+                                <input type="number" value="1" min="1" max="10" id="quantity-input">
+                                <button class="quantity-btn" id="increase-qty">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart -->
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" id="add-to-cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Cart
+                        </button>
+                        <button class="wishlist-btn" id="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                            Add to Wishlist
+                        </button>
+                    </div>
+
+                    <!-- Product Features -->
+                    <div class="product-features">
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Free shipping on orders over $100</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-undo"></i>
+                            <span>30-day return policy</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>2-year warranty</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tab-navigation">
+                <button class="tab-btn active" data-tab="description">Description</button>
+                <button class="tab-btn" data-tab="specifications">Specifications</button>
+                <button class="tab-btn" data-tab="reviews">Reviews (127)</button>
+                <button class="tab-btn" data-tab="shipping">Shipping & Returns</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-panel active" id="description">
+                    <h3>Product Description</h3>
+                    <p>Our Premium Cotton Tee represents the perfect fusion of luxury and comfort. Made from 100% organic cotton sourced from the finest farms, this t-shirt offers exceptional softness and durability.</p>
+                    <p>Features include:</p>
+                    <ul>
+                        <li>100% organic cotton construction</li>
+                        <li>Pre-shrunk for consistent fit</li>
+                        <li>Reinforced seams for longevity</li>
+                        <li>Tagless design for comfort</li>
+                        <li>Machine washable</li>
+                    </ul>
+                </div>
+
+                <div class="tab-panel" id="specifications">
+                    <h3>Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>Material</td>
+                            <td>100% Organic Cotton</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>180 GSM</td>
+                        </tr>
+                        <tr>
+                            <td>Origin</td>
+                            <td>Made in Italy</td>
+                        </tr>
+                        <tr>
+                            <td>Care Instructions</td>
+                            <td>Machine wash cold, tumble dry low</td>
+                        </tr>
+                        <tr>
+                            <td>Fit</td>
+                            <td>Regular fit</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="tab-panel" id="reviews">
+                    <h3>Customer Reviews</h3>
+                    <div class="reviews-summary">
+                        <div class="rating-overview">
+                            <div class="overall-rating">4.8</div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="rating-count">Based on 127 reviews</div>
+                        </div>
+                    </div>
+                    <div class="reviews-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Sarah M.</h4>
+                                    <div class="review-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">2 days ago</span>
+                            </div>
+                            <p>Absolutely love this tee! The quality is outstanding and it's so comfortable. Perfect fit and the material feels luxurious.</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Michael R.</h4>
+                                    <div class="review-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">1 week ago</span>
+                            </div>
+                            <p>Great quality and perfect sizing. The cotton is soft and the construction is solid. Worth every penny!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="shipping">
+                    <h3>Shipping & Returns</h3>
+                    <div class="shipping-info">
+                        <h4>Shipping</h4>
+                        <ul>
+                            <li>Free shipping on orders over $100</li>
+                            <li>Standard shipping: 3-5 business days</li>
+                            <li>Express shipping: 1-2 business days</li>
+                            <li>International shipping available</li>
+                        </ul>
+                        <h4>Returns</h4>
+                        <ul>
+                            <li>30-day return policy</li>
+                            <li>Items must be unworn and in original condition</li>
+                            <li>Free return shipping</li>
+                            <li>Refunds processed within 5-7 business days</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>You Might Also Like</h2>
+            <div class="related-grid">
+                <div class="related-item">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a4?w=300&h=400&fit=crop" alt="Related Product">
+                    <h3>Classic Hoodie</h3>
+                    <p>$189</p>
+                </div>
+                <div class="related-item">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=300&h=400&fit=crop" alt="Related Product">
+                    <h3>Premium Jacket</h3>
+                    <p>$299</p>
+                </div>
+                <div class="related-item">
+                    <img src="https://images.unsplash.com/photo-1571513720942-0b5b0b5b5b5b?w=300&h=400&fit=crop" alt="Related Product">
+                    <h3>Luxury Sweater</h3>
+                    <p>$249</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luminar</h3>
+                    <p>Illuminating luxury fashion with timeless elegance and exceptional quality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@luxe.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Fashion Ave, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luminar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be populated here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total: $<span id="cart-total">0</span></span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="product-detail.js"></script>
+</body>
+</html>
